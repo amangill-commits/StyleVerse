@@ -1,0 +1,381 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+      font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.header{
+  display: flex;
+  height: 80px;
+   /* line-height: 80px; */
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+      background-color: #fff;
+    top: 0;
+    position: fixed;
+    right: 0;
+    left: 0;
+    z-index: 10;
+    
+    
+
+}
+.myntra-logo{
+ margin-left: 2%;
+}
+.m-logo{
+  height: 36px;
+}
+.nav-bar{
+  display: flex;
+  gap: 20px;
+  min-width: 500px;
+
+  
+}
+
+.nav-bar a{
+  color: black;
+  text-decoration: none;
+display: flex;
+align-items: center;
+height: 80px;
+  
+    /* position: relative; */
+ /* padding: 15px; */
+ border-bottom: 2px solid transparent;
+  }
+.nav-bar a sup{
+  color: #ff3f6c;
+  position: relative;
+  top: -4px;
+  font-size: 10px;
+}
+.MEN{
+  display: none;
+}
+.nav-bar a:hover{
+ border-color:  #ff3f6c;
+
+}
+
+.nav-bar a:hover + .MEN{
+  display: block;
+}
+.search-bar{
+  display: flex;
+   min-width: 400px;
+    background: #f5f5f6;
+  }
+#search-icon{
+  color: gray;
+  background-color: white;
+  border-radius: 3px 0 0 3px;
+  flex-grow: 0.5;
+ padding: 10px;
+ font-size: large;
+ max-width: 40px;
+   background: #f5f5f6;
+}
+
+#search-input{
+ outline:  none;
+ border: none;
+ border-radius:  0px 3px 3px 0px;
+ background: #f5f5f6;
+ flex-grow: 2;
+}
+#actions{
+  margin-right: 10px;
+  display: flex;
+  min-width: 170px;
+  gap: 20px;
+  font-size: 13px;
+  
+}
+.actions_container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+}
+.icons-wrapper{
+  display: flex;
+  position: relative;
+}
+.bag-count{
+      /* white-space: nowrap; */
+    text-align: center;
+    line-height: 18px;
+    padding: 0 6px;
+    height: auto;
+    background: #ff3f6c;
+    position: absolute;
+    border-radius: 50%;
+    font-size: 12px;
+    color: #fff;
+    left: 13px;
+    top: -2px;
+    font-weight: 700;
+    
+}
+
+.general-info-div{
+  display: flex;
+  background-color: transparent;
+  margin-top: 100px;
+  margin-right: 24px;
+  justify-content: space-evenly;
+}
+.general-info-child-div{
+  display: flex;
+  flex-direction: column;
+}
+.general-info-child-div a{
+  text-decoration: none;
+  color: #696b79;
+  font-size: 15px;
+ }
+ .general-info-child-div h5{
+  padding-bottom: 25px;
+ }
+ #gpay-img img{
+max-width: 50%;
+height: 42px;
+ }
+ 
+.general-info-child-div p{
+  font-size: 12px;
+  margin: 20px 0 10px 0;
+} 
+#logo-images img{
+  height: 20px;
+  width: 20px;
+}
+.text-images{
+  height: 40px;
+  width: 48px;
+}
+
+strong{
+  font-size: 16px;
+}
+
+.last-col-div {
+  display: flex;
+}
+.last-col-div p{
+  font-size: 16px;
+}
+.last-col-div img{
+  position: relative;
+  top: 20px;
+}
+.last-div{
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 300px;
+  
+}
+
+main{
+  margin-top: 100px;
+}
+
+.bagItems_container{
+display: flex;
+max-width: 980px;
+   
+    margin: auto;
+    padding: 0 10px 16px;
+    min-height: 320px;
+    color: #282C3F;
+    padding-top: 32px;
+
+}
+.bagItems{
+    width: 64%;
+    padding-right: 20px;
+    border-right: 1px solid #EAEAEC;
+ 
+
+
+}
+.bag_item{
+  max-width: 980px;
+     background: white;
+    font-size: 14px;
+    padding: 12px 8px 1px 8px;
+    margin-bottom: 8px;
+    position: relative;
+    border: 1px solid #EAEAEC;
+    border-radius: 4px;
+    display: flex;
+  
+}
+.bag_item a{
+   
+    color: #282c3f;
+    text-decoration: none;
+    outline: 0
+}
+.bagitem_image{
+  width:111px;
+  height: 148px;
+  float: left;
+  object-fit: contain;
+
+}
+.bag_itemDetails{
+text-decoration: none;
+    padding-bottom: 0;
+    margin-right: 15px
+}
+.bag_ItemBrand{
+      font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 4px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 16px;
+}
+.bag_itemInfo{
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 16px;
+    text-decoration: none;
+    padding-bottom: 0;
+    margin-right: 15px
+}
+.bag_itemSeller{
+     font-size: 12px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    max-width: 62%;
+      color: #94969F;
+}
+.bagItem-size-quantiity{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+   padding: 8px 0 8px 0px
+
+}
+.bagItem-size-quantiity select{
+    white-space: nowrap;
+    padding: 2px 0px;
+    background: #F5F5F6;
+    color: #282C3F;
+    font-weight: 700;
+    cursor: pointer;
+    /* margin-right: 12px; */
+    border-radius: 2px;
+    line-height: 16px;
+    border: none;
+    
+}
+.size-quantity{
+   white-space: nowrap;
+    padding: 2px 0px;
+    background: #F5F5F6;
+    color: #282C3F;
+    font-weight: 700;
+    cursor: pointer;
+      border-radius: 2px;
+    line-height: 16px;
+    border: none;
+    
+}
+.bagItems_price{
+  display: flex;
+    white-space: nowrap;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding-right: 5px;
+    margin-top: 12px;
+    color: #282C3F;
+    line-height: 18px;
+
+}
+.current-price{
+font-weight: 700;
+
+}
+.original-price{
+      color: #94969F;
+    padding: 0px 8px;
+    text-decoration: line-through;
+
+}
+.discount{
+ color: #f16565;
+
+}
+.return-info{
+  width: 80%;
+  display: flex;
+    font-size: 12px;
+    padding-top: 8px;
+   justify-content: space-between;
+}
+.return-icon{
+    padding-top: 2px;
+   
+}
+.remove-btn{
+position: absolute;
+    top: 12px;
+    right: 11px;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    color: #212223;;
+
+
+}
+
+.price_heading{
+      font-size: 12px;
+    font-weight: 700;
+    margin: 24px 0px 16px;
+    color: #535766
+
+}
+.price_details{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  line-height: 16px;
+
+}
+.total-price{
+  font-weight: 700;
+    font-size: 15px;
+    padding-top: 16px;
+    border-top: 1px solid #EAEAEC;
+    color: #3E4152;
+    line-height: 16px
+}
+.placeOrder-btn{
+    font-size: 14px;
+    padding: 10px 16px;
+    width: 100%;
+    letter-spacing: 1px;
+    font-weight: 700;
+    border-radius: 2px;
+    border: none;
+    background-color: rgb(255, 63, 108);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.bag_price{
+   width: 35%;
+    padding-left: 10px;
+}
